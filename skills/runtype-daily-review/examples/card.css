@@ -1,0 +1,62 @@
+:root {
+  color-scheme: dark;
+  background: #10141c;
+  color: #f4f7fb;
+}
+article {
+  max-width: 40rem;
+  margin: auto;
+  padding: 1.25rem;
+}
+.ask,
+.bubble {
+  padding: 0.8rem 1rem;
+  max-width: 88%;
+  border-radius: 1rem 1rem 1rem 0.25rem;
+  background: #292e38;
+  margin: 0.5rem 0;
+}
+.ask {
+  margin: 0 0 1.5rem auto;
+  border-radius: 1rem 1rem 0.25rem 1rem;
+  background: #304c60;
+}
+.answer {
+  background: #204943;
+}
+strong {
+  display: block;
+  font-size: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+small,
+.reaction {
+  color: #c0c9d7;
+  font-size: 0.875rem;
+}
+.reaction {
+  text-align: right;
+  margin: 0 8% 2rem 0;
+}
+table {
+  border-spacing: 0;
+  width: 100%;
+  font-size: 0.925rem;
+  font-variant-numeric: tabular-nums;
+}
+th,
+td {
+  padding: 0.55rem 0.7rem;
+  text-align: left;
+  border-bottom: 1px solid #333946;
+}
+th {
+  background: #202633;
+}
+th:last-child,
+td:last-child {
+  text-align: right;
+}
+td:first-child {
+  color: #b0d6f5;
+}
