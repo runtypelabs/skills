@@ -1,0 +1,8 @@
+{
+  "question": "[care status]\nstage: active\n[patient]\n[reaction 👍 to your message: \"Your appointment is confirmed for Tuesday at 10 AM.\"]",
+  "reply": "[sent]",
+  "actions": {
+    "shown": [{ "name": "Send message", "labeled": true, "input": "See you on Tuesday!", "status": "done", "result": "" }],
+    "omitted": 0
+  }
+}
