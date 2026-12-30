@@ -96,7 +96,7 @@ Publish only the approved files and a representative sample that renders. Save t
 runtype simulations review-card publish --product prod_example --component reaction.tsx --css card.css --sample message.json
 ```
 
-Verify the returned product, refresh Daily Review and compare an open card with **Standard view**. History and the full chat retain their usual presentation. Never submit a verdict to test. If you can't access the live deck, report that separately. If the card misrepresents an outcome, stop and ask before republishing the prior files or resetting. Reset restores Standard view, not a previous custom card or layout:
+Verify the returned product, refresh Daily Review and check an open card. History uses the custom card when available. The full chat retains its standard presentation. Never submit a verdict to test. If you can't access the live deck, report that separately. If the card misrepresents an outcome, stop and ask before republishing the prior files or resetting. Reset restores Standard view, not a previous custom card or layout:
 
 ```sh
 runtype simulations review-card reset --product prod_example
