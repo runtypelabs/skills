@@ -63,23 +63,22 @@ Check auth before you change it:
 runtype auth status
 ```
 
-`runtype auth status` checks only the stored login or signup state. Then pick the first
+`runtype auth status` checks only the stored login. Then pick the first
 case that applies:
 
 1. `RUNTYPE_API_KEY` is set: run `runtype auth whoami --no-tty` and reuse that account.
    This is also how CLI commands authenticate in CI.
 2. A stored account is authenticated: reuse it.
-3. A signup is pending: run the `next` command that `auth status` prints.
-4. `auth status` reports `unauthenticated` with a `requestedOrgId`: the project is linked
-   (`.runtype/project.json`) to an organization with no stored login. Do not register; have
+3. `auth status` reports `unauthenticated` with a `requestedOrgId`: the project is linked
+   (`.runtype/project.json`) to an organization with no stored login. Have
    the user privately run `runtype auth login --api-key <key>` for that organization.
-5. The user needs a new account: run `runtype auth register --email <email>`, then
-   `runtype auth verify <code>`.
-6. The user wants the browser login flow of `runtype auth login`: the user runs it in their
+4. The user needs a new account: ask them to create one at `https://use.runtype.com`, then
+   privately run `runtype auth login --api-key <key>`.
+5. The user wants the browser login flow of `runtype auth login`: the user runs it in their
    own interactive terminal, not in an automated agent's shell.
 
 For existing-account or installation recovery, follow
-`https://runtype.ai/build.md`. Never ask for API keys in chat. Have the user
+`https://platform-docs.runtype.com/developer-guides/integrations/connect-coding-agents`. Never ask for API keys in chat. Have the user
 configure credentials privately.
 
 Common commands include `runtype agents list`, `runtype agents ensure`, `runtype dispatch`,

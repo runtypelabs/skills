@@ -27,13 +27,12 @@ give schema, catalog, or creation guidance:
 
 **If the MCP tools are not available**, check for existing authentication:
 
-- Run `runtype auth status` for a stored login or a pending signup.
+- Run `runtype auth status` for a stored login.
 - If `RUNTYPE_API_KEY` is set, verify it with `runtype auth whoami --no-tty`. The
   `status` command ignores environment credentials.
-- Reuse valid authentication. If a signup is pending, resume it with the `next` command
-  that `status` prints.
+- Reuse valid authentication.
 - If `status` reports `unauthenticated` with a `requestedOrgId`, the directory is linked
-  to an organization with no stored login. Do not register a new account: have the user
+  to an organization with no stored login. Have the user
   log in to that organization privately (`runtype auth login --api-key <key>`), or confirm
   with them before `runtype unlink` if the link is stale.
 
@@ -41,13 +40,10 @@ Keep working through the CLI while MCP is unavailable: `runtype mcp tools` lists
 hosted tools and `runtype mcp call <tool>` runs one. Use MCP after its tools appear in
 your session. A written configuration does not prove that the connection is active.
 
-**Only if the user asks for setup**, install or sign up:
+**Only if the user asks for setup**, install or sign in:
 
-- **New account.** Run `runtype auth register --email <email>`, then ask the user for the
-  6-digit code from their email and run `runtype auth verify <code>`. Neither command
-  needs a TTY or a browser. Until the email is verified, the account is temporary, with
-  limited models and quota. If you registered without `--email`, send the code with
-  `runtype auth claim <email>`.
+- **New account.** Ask the user to create one at `https://use.runtype.com`, then sign in as
+  for an existing account.
 - **Existing account.** Have the user set `RUNTYPE_API_KEY` in the environment, or run
   `runtype auth login --api-key <key>` themselves. Credentials must not be pasted into the
   conversation. Do not start the interactive browser login from a coding assistant.
@@ -72,9 +68,8 @@ your session. A written configuration does not prove that the connection is acti
 - **MCP.** Run `runtype install-mcp` for the current coding assistant, follow the action
   or restart it reports, then confirm the account with `runtype auth whoami --no-tty`.
 
-For installation or auth recovery, read the public setup script at
-`https://runtype.ai/build.md`. The raw auth protocol is at
-`https://runtype.com/auth.md`.
+For installation or auth recovery, read
+`https://platform-docs.runtype.com/developer-guides/integrations/connect-coding-agents`.
 
 ## Route to a focused skill
 
